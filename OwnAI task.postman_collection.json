@@ -1,0 +1,125 @@
+{
+	"info": {
+		"_postman_id": "de5c2e58-f15d-4a68-a57f-58b934a782fa",
+		"name": "OwnAI task",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12701605"
+	},
+	"item": [
+		{
+			"name": "Register user",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Shrey Doshi\",\r\n    \"email\": \"shrey@gmail.com\",\r\n    \"password\": \"Shrey@123\",\r\n    \"role\": \"admin\",\r\n    \"phone\": \"9876543210\",\r\n    \"city\": \"Rajkot\",\r\n    \"country\": \"India\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseUrl}}/api/auth/register",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"shrey@gmail.com\",\r\n    \"password\": \"Shrey@123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseUrl}}/api/auth/login",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List users",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJkYTI4YTZlYy1mZTlmLTQ4NmEtYTRlYi0zZjNhMTYyNTljNDAiLCJlbWFpbCI6InNocmV5QGdtYWlsLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1NjYzNTc5NCwiZXhwIjoxNzU2NzIyMTk0fQ.TY73GQ0DymqyB-L6MKUJ-Yfsl7d5E3aOtcSqogzhsTg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/auth/users",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"auth",
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get user by id",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJkYTI4YTZlYy1mZTlmLTQ4NmEtYTRlYi0zZjNhMTYyNTljNDAiLCJlbWFpbCI6InNocmV5QGdtYWlsLmNvbSIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc1NjYzNTc5NCwiZXhwIjoxNzU2NzIyMTk0fQ.TY73GQ0DymqyB-L6MKUJ-Yfsl7d5E3aOtcSqogzhsTg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/auth/users/da28a6ec-fe9f-486a-a4eb-3f3a16259c40",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"auth",
+						"users",
+						"da28a6ec-fe9f-486a-a4eb-3f3a16259c40"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
